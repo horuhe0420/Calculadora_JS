@@ -1,4 +1,4 @@
-let val1 = parseFloat(document.getElementById('num1').value);
+let val1 = parseFloat(document.getElementById('num1').value);//Obtención valores de las casillas
 let val2 = parseFloat(document.getElementById('num2').value); 
 
 
